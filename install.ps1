@@ -1,5 +1,5 @@
 $command = "window-switcher"
-$repo = "sigoden/$command"
+$repo = "SidhuManbirSingh/$command"
 $url = "https://github.com/$repo"
 
 if ($env:OS -like "Windows*") {

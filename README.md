@@ -1,32 +1,23 @@
 # Window Switcher
 
-Window-Switcher offers customizable hotkeys for quickly switching windows on Windows OS:
+Window-Switcher offers customizable hotkeys for quickly switching windows and apps on Windows OS:
 
-1. ```Alt+`(Backtick)```: switch between windows of the same app.
+1. **`Alt+\` (Backtick)`**: switch between windows of the same app.
+2. **`Alt+Tab`**: switch between open windows in a **6-column iOS dark-mode translucent pill grid** with arrow-key navigation, **live tab count badges** (with `'s` disambiguation for duplicate counts), and **File Explorer folder-name badges**. *(disabled by default — enable in `window-switcher.ini`)*
 
-![switch-windows](https://github.com/sigoden/window-switcher/assets/4012553/06d387ce-31fd-450b-adf3-01bfcfc4bce3)
+![demo](./assets/demo.gif)
 
-2. ```Alt+Tab```: switch between apps. (disabled by default)
-
-![switch-apps](https://github.com/sigoden/window-switcher/assets/4012553/0c74a7ca-3a48-4458-8d2d-b40dc041f067)
-
-**💡 Hold down the `Alt` key and tap the ``` `(Backtick)/Tab ``` key to cycle through windows/apps, Press ```Alt + `(Backtick)/Tab``` and release both keys to switch to the last active window/app.**
+**💡 Hold down the `Alt` key and tap `` ` `` (Backtick) / `Tab` (or use the Arrow keys) to cycle through windows/apps. Press `Alt + `(Backtick)/Tab` and release both keys to switch to the last active window/app.**
 
 ## Installation
 
-1. **Download:** Visit the [Github Release](https://github.com/sigoden/windows-switcher/releases) and download the `windows-switcher.zip` file.
-2. **Extract:** Unzip the downloaded file and extract the `window-switcher.exe` to your preferred location.
-3. **Launch:** `window-switcher.exe` is a standalone executable, no installation is required, just double-click the file to run it.
+1. **Download:** Visit the [GitHub Releases](https://github.com/SidhuManbirSingh/window-switcher/releases) page and download the `window-switcher-*-windows-*.zip` file.
+2. **Extract:** Unzip the downloaded file and extract `window-switcher.exe` to your preferred location.
+3. **Launch:** `window-switcher.exe` is a standalone executable—no installation is required, just double-click the file to run it.
 
 For the tech-savvy, here's a one-liner to automate the installation:
 ```ps1
-iwr -useb https://raw.githubusercontent.com/sigoden/window-switcher/main/install.ps1 | iex
-```
-
-You can also install Window-Switcher via [Scoop](https://github.com/ScoopInstaller/Scoop) with these commands:
-```ps1
-scoop bucket add extras
-scoop install extras/window-switcher
+iwr -useb https://raw.githubusercontent.com/SidhuManbirSingh/window-switcher/main/install.ps1 | iex
 ```
 
 ## Configuration
@@ -35,11 +26,11 @@ Window-Switcher offers various customization options to tailor its behavior to y
 
 To personalize Window-Switcher, you'll need a configuration file named `window-switcher.ini`. This file should be placed in the same directory as the `window-switcher.exe` file. Once you've made changes to the configuration, make sure to restart Window-Switcher so your new settings can take effect.
 
-Here is the default configuration:
+Here is the default configuration (set `enable = yes` under `[switch-apps]` to use the `Alt+Tab` grid switcher):
 
 ```ini
 # Whether to show trayicon, yes/no
-trayicon = yes 
+trayicon = yes
 
 [switch-windows]
 
@@ -63,7 +54,7 @@ merge_browser_profiles = no
 [switch-apps]
 
 # Whether to enable switching apps
-enable = no 
+enable = no
 
 # Hotkey to switch apps
 hotkey = alt+tab
@@ -77,9 +68,9 @@ only_current_desktop = auto
 
 ## Running as Administrator (Optional)
 
-Window-Switcher works in standard user mode by default. Launch Window-Switcher in administrator mode to also manage applications running in administrator mode.
+Window-Switcher works in standard user mode by default. Launch Window-Switcher in administrator mode to also manage applications running in administrator mode (such as Task Manager or elevated terminals).
 
-**Important:** If you enable the startup option while running in standard user mode, Window-Switcher will launch in standard mode upon system reboot. To ensure startup with admin privileges, launch Window-Switcher as administrator first before enabling startup.
+**Important:** If you enable the startup option while running in standard user mode, Window-Switcher will launch in standard mode upon system reboot. To ensure startup with admin privileges, launch Window-Switcher as administrator first before enabling startup from the system tray menu.
 
 ## License
 
@@ -87,4 +78,4 @@ Copyright (c) 2023-2026 window-switcher developers.
 
 window-switcher is made available under the terms of the MIT License, at your option.
 
-See the LICENSE files for license details.
+See the [LICENSE](./LICENSE) file for license details.
